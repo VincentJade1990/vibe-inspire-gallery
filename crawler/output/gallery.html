@@ -908,6 +908,52 @@ body {
   font-weight: 700;
   color: #fff;
 }
+/* ===== 全部：气泡星云 ===== */
+.nebula-stage{position:fixed;inset:0;z-index:1;display:none}
+.nebula-stage.show{display:block}
+#nebulaCanvasHost,.nebula-stage canvas{width:100%;height:100%;display:block}
+.nebula-labels{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.nebula-label{
+  position:absolute;left:0;top:0;text-align:center;white-space:nowrap;
+  padding:6px 12px;border-radius:999px;
+  background:radial-gradient(closest-side,rgba(4,5,11,.45),rgba(4,5,11,0));
+  transition:opacity .2s ease;
+}
+.nebula-label b{display:block;font-size:11px;letter-spacing:.12em;font-weight:600;color:rgba(238,241,255,.86);text-shadow:0 0 16px rgba(120,140,255,.5)}
+.nebula-label span{display:block;margin-top:2px;font-size:9px;letter-spacing:.06em;color:rgba(226,232,255,.4)}
+.nebula-bubble-label{
+  position:absolute;left:0;top:0;pointer-events:none;
+  max-width:132px;text-align:center;
+  font-size:12px;line-height:1.35;color:rgba(255,255,255,.96);
+  text-shadow:0 0 10px rgba(0,0,0,.9),0 0 18px rgba(120,150,255,.5);
+  opacity:0;transition:opacity .16s ease;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+body.nebula-active #three-container,
+body.nebula-active #bgCanvas,
+body.nebula-active #event-capture,
+body.nebula-active #bubble-labels-container{opacity:0;pointer-events:none}
+.top-shuffle{display:none}
+.top-shuffle.show{display:flex}
+.nebula-sample{
+  position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
+  background:rgba(2,3,8,.58);backdrop-filter:blur(8px);
+}
+.nebula-sample.show{display:flex}
+.nebula-sample-card{
+  position:relative;width:min(420px,86vw);padding:26px 26px 22px;border-radius:20px;
+  background:rgba(12,15,30,.94);border:1px solid rgba(160,175,255,.2);
+  box-shadow:0 30px 80px rgba(0,0,0,.6);
+}
+.nebula-sample-card h3{margin:10px 0 8px;font-size:18px;line-height:1.4}
+.nebula-sample-card p{margin:0 0 14px;font-size:13px;line-height:1.7;color:rgba(226,232,255,.7)}
+.nebula-sample-badge{display:inline-block;font-size:10px;letter-spacing:.12em;color:#fbbf24;border:1px solid rgba(251,191,36,.45);background:rgba(251,191,36,.1);padding:3px 8px;border-radius:999px}
+.nebula-sample-meta{font-size:11px;color:rgba(226,232,255,.45);padding-top:12px;border-top:1px solid rgba(160,175,255,.14)}
+.nebula-sample-close{position:absolute;right:14px;top:12px;width:28px;height:28px;border-radius:50%;border:1px solid rgba(160,175,255,.18);background:rgba(255,255,255,.04);color:rgba(226,232,255,.6);cursor:pointer;font-size:16px}
+@media (max-width:768px){
+  .nebula-label b{font-size:9px}
+  .nebula-label span{font-size:8px}
+}
 </style>
   <script src="./auth.js?v=20261119c"></script>
 <script src="./nav.js?v=20261120a"></script>
@@ -931,6 +977,12 @@ body {
 <!-- 气泡文字标签容器 -->
 <div id="bubble-labels-container"></div>
 
+<!-- 全部：气泡星云 -->
+<div id="nebulaStage" class="nebula-stage">
+  <div id="nebulaCanvasHost"></div>
+  <div id="nebulaLabels" class="nebula-labels"></div>
+</div>
+
 <!-- 搜索栏（位于导航栏下方） -->
 <div class="top-bar">
   <div class="top-center">
@@ -938,6 +990,10 @@ body {
       <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       <input type="text" id="searchInput" placeholder="搜索灵感...">
     </div>
+    <button class="shuffle-btn top-shuffle" id="shuffleBtn">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+      换一批
+    </button>
     <button class="filter-btn" id="filterToggle">筛选</button>
   </div>
 </div>
@@ -956,20 +1012,27 @@ body {
   </div>
   <div class="filter-section">
     <h4>项目类型</h4>
-    <div class="filter-tags" id="tagFilters"></div>
+    <div class="filter-tags" id="tagFilters">
+      <span class="filter-tag" data-type="tag" data-value="效率工具">效率工具</span>
+      <span class="filter-tag" data-type="tag" data-value="生活助手">生活助手</span>
+      <span class="filter-tag" data-type="tag" data-value="小游戏">小游戏</span>
+      <span class="filter-tag" data-type="tag" data-value="萌宠">萌宠</span>
+      <span class="filter-tag" data-type="tag" data-value="内容创作">内容创作</span>
+      <span class="filter-tag" data-type="tag" data-value="创意设计">创意设计</span>
+      <span class="filter-tag" data-type="tag" data-value="传统文化">传统文化</span>
+      <span class="filter-tag" data-type="tag" data-value="数据可视化">数据可视化</span>
+      <span class="filter-tag" data-type="tag" data-value="其他">其他</span>
+    </div>
   </div>
   <button class="filter-reset" id="filterReset">重置筛选</button>
 </div>
 
 <!-- 底部UI -->
 <div class="bottom-bar">
-  <button class="shuffle-btn" id="shuffleBtn">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
-    换一批
-  </button>
-  <div class="mode-toggle" id="modeToggle">
-    <span class="mode-option active" data-mode="all">全部灵感</span>
-    <span class="mode-option" data-mode="random">随机灵感</span>
+  <div class="mode-toggle tab-toggle" id="tabToggle">
+    <span class="mode-option active" data-tab="all">全部</span>
+    <span class="mode-option" data-tab="featured">精选</span>
+    <span class="mode-option" data-tab="random">随机</span>
   </div>
   <button class="bottom-btn vb-create-style" id="submitBtn">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
@@ -1105,6 +1168,7 @@ async function loadDataFromSupabase() {
       }));
 
       console.log(`[Supabase] 成功加载 ${rawCases.length} 条灵感数据`);
+      publishNebulaItems();
       return true;
 
     } catch (error) {
@@ -1118,6 +1182,25 @@ async function loadDataFromSupabase() {
   rawCases = [];
   return false;
 }
+
+// 把真实数据整理成星云需要的字段，交给 nebula-view.js
+function publishNebulaItems() {
+  window.__vbNebulaItems = rawCases.map(function (c) {
+    return {
+      id: c.id,
+      title: c.title,
+      summary: c.summary || c.description || '',
+      username: c.username || '',
+      likes: c.likes || 0,
+      category: tagListToCategory(c.tag_list || []),
+      platform_slug: c.source_platform || 'other',
+      raw: c
+    };
+  });
+  window.dispatchEvent(new Event('vb:data-ready'));
+  console.log('[Nebula] 已准备 ' + window.__vbNebulaItems.length + ' 条真实数据');
+}
+
 // ==================== 从 Supabase 加载全部标签和平台 ====================
 let allTags = [];       // 全部标签（合并自 tags 表 + inspirations 全量数据）
 let allPlatforms = [];  // 全部平台（来自 sources 表）
@@ -1224,6 +1307,35 @@ let isLongPress = false;
 
 // ==================== 模式切换状态 ====================
 let viewMode = 'all'; // 'all' | 'random'
+let activeTab = 'all'; // 'all' | 'featured' | 'random'
+
+// 底部 tab 切换：全部=新星云，精选=现有气泡云，随机=现有随机模式
+function setTab(tab) {
+  activeTab = tab;
+  document.querySelectorAll('#tabToggle .mode-option').forEach(opt => {
+    opt.classList.toggle('active', opt.dataset.tab === tab);
+  });
+  const shuffle = document.getElementById('shuffleBtn');
+  const nebula = document.getElementById('nebulaStage');
+
+  if (tab === 'all') {
+    shuffle.classList.remove('show');
+    if (window.VibeNebula) window.VibeNebula.show();
+    else if (nebula) {
+      nebula.classList.add('show');
+      document.body.classList.add('nebula-active');
+    }
+    if (viewMode === 'random') switchMode('all');
+  } else {
+    if (window.VibeNebula) window.VibeNebula.hide();
+    else if (nebula) {
+      nebula.classList.remove('show');
+      document.body.classList.remove('nebula-active');
+    }
+    shuffle.classList.toggle('show', tab === 'featured');
+    switchMode(tab === 'random' ? 'random' : 'all');
+  }
+}
 let randomIndex = 0;  // 随机模式下当前展示的气泡索引
 let randomDrag = {
   isDragging: false,
@@ -1231,14 +1343,17 @@ let randomDrag = {
   startY: 0,
   currentX: 0,
   bubbleX: 0,
+  bubbleY: 0,
+  hoverX: 0,
+  hoverY: 0,
+  hoverPx: 0,
   velocityX: 0,
+  velocityY: 0,
   deformX: 1,
   deformY: 1,
   isTransitioning: false,
   transitionDir: 0, // -1 左滑出, 1 右滑出
 };
-const SPRING_K = 0.12;
-const SPRING_DAMP = 0.82;
 const DRAG_THRESHOLD = 120; // 基础切换阈值(px)
 const EDGE_THRESHOLD = 250; // 边缘触发阈值(px)
 const VELOCITY_THRESHOLD = 8; // 速度阈值
@@ -1613,13 +1728,19 @@ class Bubble3D {
     const isCurrentRandom = viewMode === 'random' && bubbles3D[randomIndex] === this;
 
     if (isCurrentRandom && !randomDrag.isTransitioning) {
-      // 随机模式：应用弹簧物理和形变
-      const springTargetX = randomDrag.bubbleX * 0.35; // 像素转3D坐标
-      const force = (springTargetX - this.mesh.position.x) * SPRING_K;
-      randomDrag.velocityX += force;
-      randomDrag.velocityX *= SPRING_DAMP;
+      // 随机模式：悬停随动 + 拖拽跟随，都用同一套弹簧
+      const dragging = randomDrag.isDragging;
+      const stiffness = dragging ? 0.17 : 0.055;
+      const damping = dragging ? 0.7 : 0.86;
+      const targetX = dragging ? randomDrag.bubbleX * 0.35 : randomDrag.hoverX;
+      const targetY = dragging ? -randomDrag.bubbleY * 0.35 : randomDrag.hoverY;
+
+      randomDrag.velocityX += (targetX - this.mesh.position.x) * stiffness;
+      randomDrag.velocityY += (targetY - this.mesh.position.y) * stiffness;
+      randomDrag.velocityX *= damping;
+      randomDrag.velocityY *= damping;
       this.mesh.position.x += randomDrag.velocityX;
-      this.mesh.position.y += (0 - this.mesh.position.y) * 0.08; // 平滑回到中心Y
+      this.mesh.position.y += randomDrag.velocityY;
       this.mesh.position.z = this.baseZ + 20; // 随机模式下更靠前
 
       // 进入动画：从正中由小到大弹出，带轻微弹动
@@ -1638,11 +1759,13 @@ class Bubble3D {
         }
       }
 
-      // 形变效果：根据速度拉伸/压缩
-      const speed = Math.abs(randomDrag.velocityX);
-      const stretch = Math.min(speed * 0.15, 0.35);
-      randomDrag.deformX = 1 + stretch;
-      randomDrag.deformY = 1 - stretch * 0.4;
+      // 形变：只做轻量的拉伸/收缩，不旋转气泡
+      const speed = Math.hypot(randomDrag.velocityX, randomDrag.velocityY);
+      const hoverPull = dragging ? 0 : (randomDrag.hoverPx || 0) / 110;
+      const amount = Math.min(speed / 26 + hoverPull, 1);
+      randomDrag.deformX = 1 + amount * 0.1;
+      randomDrag.deformY = 1 - amount * 0.06;
+      this.mesh.rotation.z = 0;
       const randomScale = this.baseScale * 2.6; // 随机模式放大1倍
       this.mesh.scale.set(
         randomScale * enterScale * randomDrag.deformX,
@@ -1910,14 +2033,6 @@ function createBubbles() {
     label.className = 'bubble-label';
     const lines = wrapTextToLines(bubble.data.title, 10);
     label.innerHTML = lines.join('<br>');
-    // 气泡只展示灵感标题与作者，不显示来源平台
-    const sourceLine = bubble.data.username || '';
-    if (sourceLine) {
-      const source = document.createElement('span');
-      source.className = 'bubble-source';
-      source.textContent = sourceLine;
-      label.appendChild(source);
-    }
     bubbleLabelsContainer.appendChild(label);
     bubbleLabelElements.push({ label, bubble });
   });
@@ -2055,8 +2170,26 @@ function setupThreeEvents() {
     if (viewMode === 'random' && randomDrag.isDragging && !randomDrag.isTransitioning) {
       randomDrag.currentX = e.clientX;
       const dx = e.clientX - randomDrag.startX;
-      if (Math.abs(dx) > 3) randomDrag.hasMoved = true;
+      const dy = e.clientY - randomDrag.startY;
+      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) randomDrag.hasMoved = true;
       randomDrag.bubbleX = dx;
+      randomDrag.bubbleY = Math.max(-220, Math.min(220, dy));
+    } else if (viewMode === 'random' && !randomDrag.isTransitioning) {
+      // 未按下时：复制首页 hero 的悬停牵引，位移随光标距离线性增强，越靠中心越稳
+      const nx = (e.clientX - width / 2) / (width / 2);
+      const ny = (e.clientY - height / 2) / (height / 2);
+      const len = Math.hypot(nx, ny);
+      if (len < 0.02) {
+        randomDrag.hoverX = 0;
+        randomDrag.hoverY = 0;
+        randomDrag.hoverPx = 0;
+      } else {
+        const strength = Math.min(len, 1) * width * 0.024;
+        randomDrag.hoverPx = strength;
+        const worldPerPx = (2 * camera.position.z * Math.tan(camera.fov * Math.PI / 360)) / height;
+        randomDrag.hoverX = (nx / len) * strength / worldPerPx;
+        randomDrag.hoverY = -(ny / len) * strength / worldPerPx;
+      }
     }
   });
 
@@ -2068,11 +2201,16 @@ function setupThreeEvents() {
     mouse3D.set(-999, -999, 0);
 
     // 随机模式：离开屏幕复位
+    randomDrag.hoverX = 0;
+    randomDrag.hoverY = 0;
+    randomDrag.hoverPx = 0;
     if (viewMode === 'random' && randomDrag.isDragging) {
       randomDrag.isDragging = false;
       if (!randomDrag.isTransitioning) {
         randomDrag.bubbleX = 0;
+        randomDrag.bubbleY = 0;
         randomDrag.velocityX = 0;
+        randomDrag.velocityY = 0;
       }
     }
   });
@@ -2088,6 +2226,10 @@ function setupThreeEvents() {
       randomDrag.startX = e.clientX;
       randomDrag.startY = e.clientY;
       randomDrag.currentX = e.clientX;
+      randomDrag.bubbleY = 0;
+      randomDrag.hoverX = 0;
+      randomDrag.hoverY = 0;
+      randomDrag.hoverPx = 0;
       randomDrag.dragStartTime = Date.now();
       randomDrag.hasMoved = false;
       return;
@@ -2135,7 +2277,9 @@ function setupThreeEvents() {
       } else {
         // 弹簧复位
         randomDrag.bubbleX = 0;
+        randomDrag.bubbleY = 0;
         randomDrag.velocityX = 0;
+        randomDrag.velocityY = 0;
       }
       return;
     }
@@ -2176,6 +2320,10 @@ function setupThreeEvents() {
       randomDrag.startX = touch.clientX;
       randomDrag.startY = touch.clientY;
       randomDrag.currentX = touch.clientX;
+      randomDrag.bubbleY = 0;
+      randomDrag.hoverX = 0;
+      randomDrag.hoverY = 0;
+      randomDrag.hoverPx = 0;
       randomDrag.dragStartTime = Date.now();
       randomDrag.hasMoved = false;
       return;
@@ -2208,8 +2356,10 @@ function setupThreeEvents() {
     if (viewMode === 'random' && randomDrag.isDragging && !randomDrag.isTransitioning) {
       randomDrag.currentX = touch.clientX;
       const dx = touch.clientX - randomDrag.startX;
-      if (Math.abs(dx) > 3) randomDrag.hasMoved = true;
+      const dy = touch.clientY - randomDrag.startY;
+      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) randomDrag.hasMoved = true;
       randomDrag.bubbleX = dx;
+      randomDrag.bubbleY = Math.max(-220, Math.min(220, dy));
       return;
     }
 
@@ -2268,6 +2418,11 @@ function setupThreeEvents() {
 
 // ==================== 动画循环 ====================
 function animate(time) {
+  // 星云 tab 激活时暂停旧场景，避免两个渲染循环同时跑
+  if (document.body.classList.contains('nebula-active')) {
+    animationId = requestAnimationFrame(animate);
+    return;
+  }
   // 背景 Canvas 粒子气泡（复用 landing.html）
   bgCtx.clearRect(0, 0, width, height);
   bgBubbles.forEach(function(b) {
@@ -2448,8 +2603,9 @@ function populateFilterTags() {
     });
   }
 
-  // 项目类型标签：优先使用从 tags 表查到的全部标签
+  // 项目类型标签：使用页面内置的固定分类，不再从数据库自由标签动态生成
   var tagContainer = document.getElementById('tagFilters');
+  if (tagContainer.children.length > 0) return; // 已有固定分类，保持不变
   tagContainer.innerHTML = '';
 
   if (allTags.length > 0) {
@@ -2481,6 +2637,29 @@ function populateFilterTags() {
   }
 }
 
+// ==================== 项目类型归类 ====================
+// 固定 9 个项目类型；数据库里的自由标签在筛选时归入对应类型
+var TAG_CATEGORY = {
+  '效率工具': ['工具', '效率工具', '工具箱', '自用工具', '商业应用', '企业系统', 'WMS', 'BOM', 'SMT', '工厂', '保养系统', '期货交割库', '上架', '计算器', '打卡', '专注', '短信提醒', '贵金属回收'],
+  '生活助手': ['生活助手', '生活', '记录', '健身', '跑步', '减肥', '健康档案', '菜谱', '食谱', '美食', '咖啡机', '冰箱管理', '家居', '记账', '日记', '手帐', '睡眠', '陪伴', '亲子', '情感情绪', '违停挪车', '上门服务'],
+  '小游戏': ['小游戏', '游戏', '微信小游戏', '消除', '游乐园'],
+  '萌宠': ['萌宠', '宠物', '宠医'],
+  '内容创作': ['内容创作', '内容', '表情包', 'AI生成', '视频转实况图', '照片整理', '阅读', '灵感记录', '作品', '播放器', '刷视频'],
+  '创意设计': ['创意设计', '设计', '3D', '3D模型', '3D打印', '山体模型', '可编辑', '换衣', '试衣', '拼豆'],
+  '传统文化': ['传统文化', '水浒', '历史人物', '命盘', '算命', '风水', '抽签', '塔罗牌'],
+  '数据可视化': ['数据可视化', '轨迹', '参考分析', '3D星图']
+};
+
+function tagListToCategory(tags) {
+  for (var cat in TAG_CATEGORY) {
+    var list = TAG_CATEGORY[cat];
+    for (var i = 0; i < tags.length; i++) {
+      if (list.indexOf(tags[i]) >= 0) return cat;
+    }
+  }
+  return '其他';
+}
+
 // ==================== 过滤逻辑 ====================
 function applyFilters() {
   let result = rawCases;
@@ -2501,11 +2680,9 @@ function applyFilters() {
     result = result.filter(c => activeFilters.platform.has(c.source_platform));
   }
 
-  // 标签筛选
+  // 标签筛选：把自由标签归类到固定项目类型后再匹配
   if (activeFilters.tag.size > 0) {
-    result = result.filter(c =>
-      (c.tag_list || []).some(t => activeFilters.tag.has(t))
-    );
+    result = result.filter(c => activeFilters.tag.has(tagListToCategory(c.tag_list || [])));
   }
 
   filteredCases = result;
@@ -2526,6 +2703,16 @@ function applyFilters() {
   }
 
   createBubbles();
+
+  // 同步筛选状态给星云：有搜索/筛选时隐藏占位气泡，只留真实匹配项
+  if (window.VibeNebula) {
+    window.VibeNebula.setFilter({
+      query: searchQuery,
+      cats: Array.from(activeFilters.tag),
+      platforms: Array.from(activeFilters.platform),
+      active: !!(searchQuery || activeFilters.tag.size || activeFilters.platform.size)
+    });
+  }
 
   // 如果当前在随机模式且索引越界，重新随机选择
   if (viewMode === 'random' && bubbles3D.length > 0) {
@@ -2900,15 +3087,18 @@ function switchMode(mode) {
 
   viewMode = mode;
 
-  // 更新UI
-  document.querySelectorAll('.mode-option').forEach(opt => {
-    opt.classList.toggle('active', opt.dataset.mode === mode);
-  });
+  // tab 的高亮统一由 setTab 处理，这里不再重复操作 .mode-option
 
   if (mode === 'random') {
     // 随机选择一个已发布、审核通过的气泡索引
     if (bubbles3D.length > 0) {
       randomIndex = Math.floor(Math.random() * bubbles3D.length);
+      // 切入随机时先居中，避免从精选位置慢慢漂移过来
+      const cur = bubbles3D[randomIndex];
+      cur.mesh.position.set(0, 0, cur.baseZ + 20);
+      cur.mesh.material.uniforms.uOpacity.value = 0.95;
+      cur.mesh.visible = true;
+      cur.enterTime = Date.now();
     }
     // 重置拖拽状态
     randomDrag = {
@@ -2917,7 +3107,12 @@ function switchMode(mode) {
       startY: 0,
       currentX: 0,
       bubbleX: 0,
+      bubbleY: 0,
+      hoverX: 0,
+      hoverY: 0,
+      hoverPx: 0,
       velocityX: 0,
+      velocityY: 0,
       deformX: 1,
       deformY: 1,
       isTransitioning: false,
@@ -2971,7 +3166,9 @@ function startTransition(dir) {
 
     // 重置randomDrag
     randomDrag.bubbleX = 0;
+    randomDrag.bubbleY = 0;
     randomDrag.velocityX = 0;
+    randomDrag.velocityY = 0;
     randomDrag.isTransitioning = false;
     randomDrag.deformX = 1;
     randomDrag.deformY = 1;
@@ -3039,14 +3236,14 @@ function setupUI() {
     applyFilters();
   });
 
-  // 模式切换开关
-  document.getElementById('modeToggle').addEventListener('click', e => {
+  // 底部三个 tab：全部 / 精选 / 随机
+  document.getElementById('tabToggle').addEventListener('click', e => {
     const opt = e.target.closest('.mode-option');
     if (!opt) return;
-    const mode = opt.dataset.mode;
-    if (mode && mode !== viewMode) {
+    const tab = opt.dataset.tab;
+    if (tab && tab !== activeTab) {
       if (!audioCtx) initAudio();
-      switchMode(mode);
+      setTab(tab);
     }
   });
 
@@ -3117,6 +3314,7 @@ function init() {
   initThreeJS();   // 先初始化 Three.js 场景
   applyFilters();  // 再创建气泡
   animationId = requestAnimationFrame(animate);
+  setTab('all');   // 默认进入「全部」星云
 
   // 预初始化 AudioContext（等待用户交互后创建）
   // audioCtx 将在首次用户交互时通过 onFirstInteraction → initAudio() 创建
@@ -3160,6 +3358,7 @@ window.__vbGalleryCleanup = function () {
   }
 };
 </script>
+<script type="module" src="./nebula-view.js?v=20261202c"></script>
 
 </body>
 </html>
