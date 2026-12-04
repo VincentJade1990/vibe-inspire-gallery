@@ -92,13 +92,6 @@ def map_item(item, status):
     tags = [t.strip() for t in (item.get("tags") or []) if isinstance(t, str) and t.strip()]
     tools = [t.strip() for t in (item.get("ai_tools_reported") or []) if isinstance(t, str) and t.strip()]
 
-    desc_parts = [summary] if summary else []
-    if tools:
-        desc_parts.append("AI 工具：" + "、".join(tools) + "（作者或目录自述，未经独立验证）。")
-    desc_parts.append(
-        "编辑说明：标题与摘要由 VibeBubble 根据公开信息编辑整理，完整内容请以来源链接为准。"
-    )
-
     item_id = (item.get("id") or "").replace("vb_", "") or "unknown"
     slug = f"{slugify(name)}-{slugify(item_id)}"
 
@@ -107,7 +100,7 @@ def map_item(item, status):
         "short_title": name[:80] if name else None,
         "slug": slug,
         "summary": summary or None,
-        "description": "\n\n".join(desc_parts),
+        "description": summary or None,
         "source_url": item.get("source_url") or None,
         "source_platform": platform,
         "author_name": author or None,
