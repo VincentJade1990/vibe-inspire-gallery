@@ -1,0 +1,2660 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "VibeBubble 公开案例试采 50 条",
+  "collected_date": "2026-11-30",
+  "language": "zh-CN",
+  "total": 50,
+  "scope": "首批侧重互动、视觉、创作和个人工具；46 条来自 BuiltByVibe、4 条来自 VibeCoding.is。不是全网代表性样本，未直接采集 Reddit/X/TikTok/Instagram。",
+  "verification_summary": {
+    "source_pages_read": 50,
+    "product_pages_http_accessible": 49,
+    "product_pages_access_blocked": 1,
+    "functionally_tested": 0
+  },
+  "usage_notes": [
+    "中文标题为编辑概括，不是原产品正式中文名称。",
+    "summary_zh 为根据公开介绍整理的功能摘要，不代表实测结论。",
+    "ai_tools_reported 与开发方式均为目录或作者自述，未经独立审计。",
+    "图片未采集；收入未核实，相关字段为空。",
+    "导入前将 category_id 映射至站内既有分类；使用 id 或产品地址去重，勿虚构点赞、评分和发布时间。",
+    "发现一个目录链接已改为其他用途，已排除该案例；一个案例按应用商店更新了名称。",
+    "items 是案例数组，可直接用于后续字段映射；此文件未修改线上数据库。"
+  ],
+  "categories": [
+    {
+      "id": "games",
+      "name": "互动游戏",
+      "count": 13
+    },
+    {
+      "id": "visual",
+      "name": "视觉实验",
+      "count": 7
+    },
+    {
+      "id": "creative",
+      "name": "设计创作",
+      "count": 8
+    },
+    {
+      "id": "learning",
+      "name": "学习探索",
+      "count": 10
+    },
+    {
+      "id": "productivity",
+      "name": "效率工具",
+      "count": 7
+    },
+    {
+      "id": "life",
+      "name": "生活与服务",
+      "count": 5
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "name": "Ambient music website",
+      "source_url": "https://builtbyvibe.dev/project/ambient-music-website-2jba",
+      "product_url": "https://enikq.com/",
+      "reason": "当前产品主页介绍为商品发现目录，与原音乐场景描述不符，未纳入50条。"
+    }
+  ],
+  "items": [
+    {
+      "id": "vb_25170a4f1c88",
+      "name": "Safe Sand",
+      "aliases": [],
+      "title_zh": "手机沙粒模拟器",
+      "summary_zh": "在手机上玩一盘会流动的沙子：倾斜手机，沙粒会滑向一侧；用手指划过，还能挖出沟槽。把沙粒的堆积、摩擦和声音做成可以随手玩的解压体验。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "物理模拟",
+        "解压",
+        "手机交互"
+      ],
+      "author": "Ivan Charapanau (github.com/av)",
+      "product_url": "https://av.github.io/safe-sand/",
+      "repository_url": "https://github.com/av/safe-sand",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/safe-sand-eiqo",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/safe-sand-eiqo",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://av.github.io/safe-sand/",
+        "product_page_title": "Sand | Hyper-Realistic Sand Simulator in Your Browser",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 1,
+      "author_info": {
+        "public_name_or_handle": "Ivan Charapanau (github.com/av)",
+        "source_url": "https://builtbyvibe.dev/project/safe-sand-eiqo",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_ef0d48edd130",
+      "name": "EBB",
+      "aliases": [],
+      "title_zh": "水、冰、蒸汽变身闯关",
+      "summary_zh": "主角是一团可以变换形态的水。变成水流穿过狭窄通道，冻成冰块压住机关，再化成蒸汽向上飘。根据障碍选择形态，在浏览器里完成物理解谜。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "形态变化",
+        "物理解谜",
+        "浏览器游戏"
+      ],
+      "author": "jonesiller",
+      "product_url": "https://tesana.com/game/ebb",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/ebb-drrw",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/ebb-drrw",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://tesana.com/game/ebb",
+        "product_page_title": "EBB: Play Free Online Platformer | Tesana",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 2,
+      "author_info": {
+        "public_name_or_handle": "jonesiller",
+        "source_url": "https://builtbyvibe.dev/project/ebb-drrw",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_4d20d39ddf2d",
+      "name": "Cozy Hamster",
+      "aliases": [],
+      "title_zh": "在线养仓鼠",
+      "summary_zh": "不用买笼子，也能给仓鼠布置一个家。连接箱子和管道，放上跑轮、灯和植物，再看三维小仓鼠四处探索、囤粮和做窝。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "虚拟宠物",
+        "空间搭建",
+        "治愈"
+      ],
+      "author": "Cozy Hamster",
+      "product_url": "https://cozyhamster.com/play/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/cozy-hamster-1nmz",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/cozy-hamster-1nmz",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://cozyhamster.com/play/",
+        "product_page_title": "Cozy Hamster",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 3,
+      "author_info": {
+        "public_name_or_handle": "Cozy Hamster",
+        "source_url": "https://builtbyvibe.dev/project/cozy-hamster-1nmz",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_36598eeaebdc",
+      "name": "My Octopus Friend",
+      "aliases": [],
+      "title_zh": "小章鱼海底冒险",
+      "summary_zh": "扮演一只小章鱼，探索不同的海底区域，结识动物伙伴、收集宝物并挑战守卫。冒险之外，还能重建自己的家园，把探索和养成结合起来。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "海底探索",
+        "冒险",
+        "虚拟世界"
+      ],
+      "author": "OctoGuy",
+      "product_url": "https://store.steampowered.com/app/5352990/My_Octopus_Friend/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/my-octopus-friend-bhb8",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/my-octopus-friend-bhb8",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://store.steampowered.com/app/5352990/My_Octopus_Friend/",
+        "product_page_title": "My Octopus Friend on Steam",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 4,
+      "author_info": {
+        "public_name_or_handle": "OctoGuy",
+        "source_url": "https://builtbyvibe.dev/project/my-octopus-friend-bhb8",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_75319259561a",
+      "name": "thoosie - Draw & Ride Coasters",
+      "aliases": [],
+      "title_zh": "手绘过山车小游戏",
+      "summary_zh": "自己画轨道，再让过山车跑一遍。可以自由画线、加回环、设置刹车和发射段，反复调整轨道，看看什么样的设计既能跑通又足够刺激。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "自由绘制",
+        "轨道设计",
+        "模拟"
+      ],
+      "author": "thoosie",
+      "product_url": "https://pgskizzes.itch.io/thoosie",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/thoosie-draw-ride-coasters-s81u",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/thoosie-draw-ride-coasters-s81u",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://pgskizzes.itch.io/thoosie",
+        "product_page_title": "thoosie by pgskizzes",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 5,
+      "author_info": {
+        "public_name_or_handle": "thoosie",
+        "source_url": "https://builtbyvibe.dev/project/thoosie-draw-ride-coasters-s81u",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_56a03ddd6e9e",
+      "name": "3D lunar rover survey game",
+      "aliases": [],
+      "title_zh": "三维月球车驾驶游戏",
+      "summary_zh": "在浏览器里驾驶月球车，探索月面、采集样本并完成勘探任务。也可以选择自由探索模式，观察车轮在月壤上留下的痕迹。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "月球车",
+        "三维场景",
+        "探索"
+      ],
+      "author": "winch (@winchxyz)",
+      "product_url": "https://winchxyz.github.io/moon-rover/",
+      "repository_url": "https://github.com/winchxyz/moon-rover",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/i-created-a-3d-lunar-rover-survey-game-with-opus-5-a12c",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/i-created-a-3d-lunar-rover-survey-game-with-opus-5-a12c",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://winchxyz.github.io/moon-rover/",
+        "product_page_title": "REGOLITH — The Silence at Anaxagoras",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 6,
+      "author_info": {
+        "public_name_or_handle": "winch (@winchxyz)",
+        "source_url": "https://builtbyvibe.dev/project/i-created-a-3d-lunar-rover-survey-game-with-opus-5-a12c",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_b0a2d8c71300",
+      "name": "JellyBlob.win — Multiplayer Jelly Arena",
+      "aliases": [],
+      "title_zh": "多人果冻大乱斗",
+      "summary_zh": "操控一团透明果冻，在池塘里收集露珠、不断长大。用移动留下的轨迹围堵对手，也能跳跃或缩小身体换取加速，把弹性形变融入多人对战。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "果冻",
+        "多人互动",
+        "弹性形变"
+      ],
+      "author": "kvickan (github.com/GamesByAI)",
+      "product_url": "https://jellyblob.win",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/jellyblobwin-multiplayer-jelly-arena-7hxs",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "ChatGPT",
+        "Astra",
+        "Opus",
+        "Codex",
+        "VoxCPM2",
+        "Whisper"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/jellyblobwin-multiplayer-jelly-arena-7hxs",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://jellyblob.win",
+        "product_page_title": "JellyBlob.win — Free Online Multiplayer Jelly .io Game (No Download)",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 7,
+      "author_info": {
+        "public_name_or_handle": "kvickan (github.com/GamesByAI)",
+        "source_url": "https://builtbyvibe.dev/project/jellyblobwin-multiplayer-jelly-arena-7hxs",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_da2eab5c619f",
+      "name": "SunaBox",
+      "aliases": [],
+      "title_zh": "沙子和水的物理实验室",
+      "summary_zh": "往画布里放沙子、水和其他材料，再改变重力、加热或触发碰撞。可以让沙子熔成玻璃、让爆米花受热膨胀，也能自己搭建机关观察结果。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "物理沙盒",
+        "材料实验",
+        "自由创造"
+      ],
+      "author": "Darien Bathalter (github.com/DARIENBATHALTER)",
+      "product_url": "https://sunabox.darienbathalter.com/",
+      "repository_url": "https://engine.sunabox.dev/",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/sunabox-oq0r",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/sunabox-oq0r",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://sunabox.darienbathalter.com/",
+        "product_page_title": "SunaBox — particle sandbox",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 8,
+      "author_info": {
+        "public_name_or_handle": "Darien Bathalter (github.com/DARIENBATHALTER)",
+        "source_url": "https://builtbyvibe.dev/project/sunabox-oq0r",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_a5f0dd0f4efd",
+      "name": "Rise Fig",
+      "aliases": [
+        "Mahjong Rise"
+      ],
+      "title_zh": "麻将消除＋花园养成",
+      "summary_zh": "配对消除麻将牌，赢得资源后升级房屋、种植物和喂宠物。每一局短小游戏都能推进庭院成长，让消除成绩变成看得见的变化。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "配对消除",
+        "庭院养成",
+        "休闲"
+      ],
+      "author": "Oleksii Hnylytskyi",
+      "product_url": "https://play.google.com/store/apps/details?id=com.rise.mahjong",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/mahjong-rise-k12w",
+      "additional_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.rise.mahjong"
+      ],
+      "ai_tools_reported": [
+        "Cursor"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/mahjong-rise-k12w",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://play.google.com/store/apps/details?id=com.rise.mahjong",
+        "product_page_title": "Rise Fig - Apps on Google Play",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [
+        "目录名称为 Mahjong Rise；同一作者、同一应用 ID 的 Google Play 当前名称为 Rise Fig，介绍中的核心玩法对应。"
+      ],
+      "display_index": 9,
+      "author_info": {
+        "public_name_or_handle": "Oleksii Hnylytskyi",
+        "source_url": "https://builtbyvibe.dev/project/mahjong-rise-k12w",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_39896360d3b1",
+      "name": "firewood splitting simulator",
+      "aliases": [],
+      "title_zh": "劈柴模拟器",
+      "summary_zh": "在三维场景里挥动斧头，把木头一块块劈开。作者把自己院子里的木墩、木材和斧头扫描进作品，再参考真实劈柴动作制作互动体验。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "解压",
+        "三维交互",
+        "日常模拟"
+      ],
+      "author": "shapirog",
+      "product_url": "https://screen.toys/firewood/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/firewood-splitting-simulator-a1gf",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Google Antigravity"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/firewood-splitting-simulator-a1gf",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://screen.toys/firewood/",
+        "product_page_title": "Firewood Splitting Simulator",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 10,
+      "author_info": {
+        "public_name_or_handle": "shapirog",
+        "source_url": "https://builtbyvibe.dev/project/firewood-splitting-simulator-a1gf",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_c63ab153af20",
+      "name": "Crayon Contraptions",
+      "aliases": [],
+      "title_zh": "蜡笔物理解谜游戏",
+      "summary_zh": "用不同特性的蜡笔搭出机关，让物体通过连锁反应完成关卡目标。手绘画面配合物理变化，把涂鸦变成能运行、能反复试验的小游戏。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "蜡笔画风",
+        "物理解谜",
+        "连锁反应"
+      ],
+      "author": "winch (@winchxyz)",
+      "product_url": "https://winchxyz.github.io/crayon-contraptions/",
+      "repository_url": "https://github.com/winchxyz/crayon-contraptions",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/crayon-contraptions-238w",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/crayon-contraptions-238w",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://winchxyz.github.io/crayon-contraptions/",
+        "product_page_title": "Crayon Contraptions",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 11,
+      "author_info": {
+        "public_name_or_handle": "winch (@winchxyz)",
+        "source_url": "https://builtbyvibe.dev/project/crayon-contraptions-238w",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_f7d6d6564ace",
+      "name": "Nelly Jellies : Cozy Merge",
+      "aliases": [],
+      "title_zh": "水母合并消除游戏",
+      "summary_zh": "发射不同颜色的水母，通过匹配、合并和道具争取更高分数。单局时间短，网页就能开始玩，适合随手体验的轻量休闲游戏。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "气泡合并",
+        "水母",
+        "休闲消除"
+      ],
+      "author": "MightyBig",
+      "product_url": "https://www.nellyjellies.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/nelly-jellies-cozy-merge-r6ni",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Google Gemini",
+        "Cline"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/nelly-jellies-cozy-merge-r6ni",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://www.nellyjellies.com/",
+        "product_page_title": "Nelly Jellies: Cozy Merge!",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 12,
+      "author_info": {
+        "public_name_or_handle": "MightyBig",
+        "source_url": "https://builtbyvibe.dev/project/nelly-jellies-cozy-merge-r6ni",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_3a91714760e4",
+      "name": "Deadhead - Robotaxi Fleet Sim",
+      "aliases": [],
+      "title_zh": "无人出租车队经营模拟",
+      "summary_zh": "经营一支无人出租车队，安排接单、调度和充电。观察空驶、能源和其他运营成本怎样影响收益，用一套可操作的模拟理解车队生意。",
+      "category_id": "games",
+      "category_zh": "互动游戏",
+      "tags": [
+        "经营模拟",
+        "无人出租车",
+        "调度"
+      ],
+      "author": "Pavel Kotyza (github.com/kotyzap)",
+      "product_url": "https://game.deadhead.cc",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/deadhead-robotaxi-fleet-sim",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/deadhead-robotaxi-fleet-sim",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://game.deadhead.cc",
+        "product_page_title": "Deadhead — Robotaxi Fleet Simulator",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 13,
+      "author_info": {
+        "public_name_or_handle": "Pavel Kotyza (github.com/kotyzap)",
+        "source_url": "https://builtbyvibe.dev/project/deadhead-robotaxi-fleet-sim",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_9785aa63787e",
+      "name": "Fish Tank Plus",
+      "aliases": [],
+      "title_zh": "三维鱼缸动态桌面",
+      "summary_zh": "把电脑屏幕变成一座会游动的鱼缸，可作为屏保、动态桌面或全屏观赏。多显示器还能连成一个大鱼缸，让鱼从一块屏幕游到另一块。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "动态桌面",
+        "水族箱",
+        "三维视觉"
+      ],
+      "author": "Leks (Technology 83)",
+      "product_url": "https://fishtankplus.com/",
+      "repository_url": "https://github.com/leksicon1/aquarium",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/ultra-aquarium-i43l",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "ChatGPT",
+        "Grok"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/ultra-aquarium-i43l",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://fishtankplus.com/",
+        "product_page_title": "Fish Tank Plus - Aquarium Screensaver & Live Wallpaper",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 14,
+      "author_info": {
+        "public_name_or_handle": "Leks (Technology 83)",
+        "source_url": "https://builtbyvibe.dev/project/ultra-aquarium-i43l",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_17f16db6facd",
+      "name": "Ardor Retro Computer",
+      "aliases": [],
+      "title_zh": "复古电脑终端体验",
+      "summary_zh": "打开网页就像面对一台老式电脑：发光的字符、复古屏幕色彩和键盘操作都被重新做了出来。还能切换颜色、浏览字符动画和使用命令行。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "复古电脑",
+        "字符艺术",
+        "界面实验"
+      ],
+      "author": "Viacheslav Sheikin (@v_sheikin)",
+      "product_url": "https://ardor.cloud/retro-computer?ref=builtbyvibe",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/ardor-retro-computer-2ovk",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/ardor-retro-computer-2ovk",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://ardor.cloud/retro-computer?ref=builtbyvibe",
+        "product_page_title": "Ardor Retro Computer — Explore Ardor on a Phosphor CRT",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 15,
+      "author_info": {
+        "public_name_or_handle": "Viacheslav Sheikin (@v_sheikin)",
+        "source_url": "https://builtbyvibe.dev/project/ardor-retro-computer-2ovk",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_338e1be04f58",
+      "name": "BitBackgrounds",
+      "aliases": [],
+      "title_zh": "动态像素风景合集",
+      "summary_zh": "浏览雨夜街巷、壁炉、海岸日落等像素风景。场景由代码实时绘制，不依赖一段循环视频，可作为网页里的动态背景和氛围装饰。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "像素艺术",
+        "动态背景",
+        "氛围"
+      ],
+      "author": "gimmeslack12",
+      "product_url": "https://www.bitbackgrounds.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/bitbackgrounds-n8ka",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "ChatGPT"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/bitbackgrounds-n8ka",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://www.bitbackgrounds.com/",
+        "product_page_title": "bitbackgrounds",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 16,
+      "author_info": {
+        "public_name_or_handle": "gimmeslack12",
+        "source_url": "https://builtbyvibe.dev/project/bitbackgrounds-n8ka",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_23c1089ab66b",
+      "name": "TeslaFun",
+      "aliases": [],
+      "title_zh": "车载屏幕小游戏与屏保",
+      "summary_zh": "为特斯拉车载浏览器制作的互动合集，包含触控小游戏、动态仪表画面和放松场景。不用安装应用，打开网页即可选择不同玩法。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "车载屏幕",
+        "触控",
+        "氛围视觉"
+      ],
+      "author": "TeslaFun",
+      "product_url": "https://teslafun.app/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/teslafun-y08x",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/teslafun-y08x",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://teslafun.app/",
+        "product_page_title": "Tesla Browser Screensavers & Interactive Games | TeslaFun",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 17,
+      "author_info": {
+        "public_name_or_handle": "TeslaFun",
+        "source_url": "https://builtbyvibe.dev/project/teslafun-y08x",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_b522ee070429",
+      "name": "Black Hole Sandbox",
+      "aliases": [],
+      "title_zh": "手机黑洞视觉沙盒",
+      "summary_zh": "在手机里观察黑洞周围的光线变化，再调整颜色、纹理和发光效果。还可以加入自己的照片或环绕表情，并尝试把黑洞放进增强现实场景。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "黑洞",
+        "交互视觉",
+        "增强现实"
+      ],
+      "author": "Tim Corin",
+      "product_url": "https://altroadstudio.com/apps/black-hole-sandbox",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/black-hole-sandbox-82o6",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/black-hole-sandbox-82o6",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://altroadstudio.com/apps/black-hole-sandbox",
+        "product_page_title": "Black Hole Sandbox: Realistic Black Hole Simulator for iPhone and AR — Altroad Studio",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 18,
+      "author_info": {
+        "public_name_or_handle": "Tim Corin",
+        "source_url": "https://builtbyvibe.dev/project/black-hole-sandbox-82o6",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_8f755550d6fd",
+      "name": "Weatherling",
+      "aliases": [],
+      "title_zh": "电脑桌面下雨特效",
+      "summary_zh": "让雨滴落在正在使用的电脑桌面上。雨水会沿窗口上沿积聚，再从两侧流下；调大雨量还能形成小瀑布，把窗口本身变成天气效果的一部分。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "桌面天气",
+        "雨滴",
+        "环境交互"
+      ],
+      "author": "Matt Senter",
+      "product_url": "https://apps.apple.com/us/app/weatherling/id6813641198?mt=12",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/weatherling-kqyd",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/weatherling-kqyd",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://apps.apple.com/us/app/weatherling-live-weather-fx/id6813641198?mt=12",
+        "product_page_title": "‎Weatherling: Live Weather FX App - App Store",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 19,
+      "author_info": {
+        "public_name_or_handle": "Matt Senter",
+        "source_url": "https://builtbyvibe.dev/project/weatherling-kqyd",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_ce671470c5d3",
+      "name": "Geode - Non-Euclidian File Explorer",
+      "aliases": [],
+      "title_zh": "开飞船逛文件夹",
+      "summary_zh": "把文件夹变成一片可以飞行探索的三维空间。驾驶小飞船靠近文件、查看预览，还能把文件夹里的音乐作为播放列表，尝试另一种浏览文件的方式。",
+      "category_id": "visual",
+      "category_zh": "视觉实验",
+      "tags": [
+        "空间界面",
+        "文件浏览",
+        "三维导航"
+      ],
+      "author": "Darien Bathalter (github.com/DARIENBATHALTER)",
+      "product_url": "https://geode.gnatgpt.app",
+      "repository_url": "https://github.com/zhvhmvrhlmt/Geode",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/geode-non-euclidian-file-explorer-gl0j",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/geode-non-euclidian-file-explorer-gl0j",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://geode.gnatgpt.app",
+        "product_page_title": "GEODE",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 20,
+      "author_info": {
+        "public_name_or_handle": "Darien Bathalter (github.com/DARIENBATHALTER)",
+        "source_url": "https://builtbyvibe.dev/project/geode-non-euclidian-file-explorer-gl0j",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_5b06f125911f",
+      "name": "Typist",
+      "aliases": [],
+      "title_zh": "照片转字符画",
+      "summary_zh": "上传照片，把画面转成可以复制粘贴的文字图案。工具会根据不同社交平台的排版限制调整字符布局，并提供预览，减少粘贴后错行的问题。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "字符画",
+        "照片转换",
+        "社交表达"
+      ],
+      "author": "winch (@winchxyz)",
+      "product_url": "https://winchxyz.github.io/typist/",
+      "repository_url": "https://github.com/winchxyz/typist",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/typist-eoe0",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/typist-eoe0",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://winchxyz.github.io/typist/",
+        "product_page_title": "Typist: any photo, in text",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 21,
+      "author_info": {
+        "public_name_or_handle": "winch (@winchxyz)",
+        "source_url": "https://builtbyvibe.dev/project/typist-eoe0",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_a2b6fb857488",
+      "name": "Spiralist",
+      "aliases": [],
+      "title_zh": "照片转一笔画",
+      "summary_zh": "把照片重新画成一条不断开的线，可以选择螺旋、轮廓或迷宫等效果。除了导出图片和矢量文件，还能生成从落笔到完成的绘制过程视频。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "一笔画",
+        "生成艺术",
+        "照片转换"
+      ],
+      "author": "winch (@winchxyz)",
+      "product_url": "https://winchxyz.github.io/spiralist/",
+      "repository_url": "https://github.com/winchxyz/spiralist",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/spiralist-vryc",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/spiralist-vryc",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://winchxyz.github.io/spiralist/",
+        "product_page_title": "Spiralist",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 22,
+      "author_info": {
+        "public_name_or_handle": "winch (@winchxyz)",
+        "source_url": "https://builtbyvibe.dev/project/spiralist-vryc",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_0164a38bf9ce",
+      "name": "Poster Generator",
+      "aliases": [],
+      "title_zh": "自制可打印海报",
+      "summary_zh": "上传自己的图片，搭配标题、曲目或其他文字，制作专辑、电影、活动等主题海报。选择模板和纸张尺寸后，导出用于打印的图片或 PDF。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "海报",
+        "版式设计",
+        "打印"
+      ],
+      "author": "Pixzl",
+      "product_url": "https://poster-studio-iizb-lilac.vercel.app/",
+      "repository_url": "https://github.com/Pixzl1/poster-studio",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/poster-generator-k2ms",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/poster-generator-k2ms",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://poster-studio-iizb-lilac.vercel.app/",
+        "product_page_title": "Poster Studio",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 23,
+      "author_info": {
+        "public_name_or_handle": "Pixzl",
+        "source_url": "https://builtbyvibe.dev/project/poster-generator-k2ms",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_9adb263fdfb2",
+      "name": "KNOCK-KNOCK groovebox",
+      "aliases": [],
+      "title_zh": "浏览器节拍制作器",
+      "summary_zh": "打开网页就能组合采样、编排节奏，试着做一段自己的音乐。面向想随手玩音乐、又不想先学习复杂制作软件的人。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "节奏",
+        "音乐制作",
+        "采样"
+      ],
+      "author": "withatee",
+      "product_url": "https://knock.everything-something.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/knock-knock-groovebox-wwnx",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/knock-knock-groovebox-wwnx",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://knock.everything-something.com/",
+        "product_page_title": "Knock Knock",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 24,
+      "author_info": {
+        "public_name_or_handle": "withatee",
+        "source_url": "https://builtbyvibe.dev/project/knock-knock-groovebox-wwnx",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_75e5ee01ea04",
+      "name": "Flipspark",
+      "aliases": [],
+      "title_zh": "音乐创作灵感卡",
+      "summary_zh": "不知道下一首歌怎么开始时，抽几张卡组合乐器、节奏和效果方向。不满意可以重抽，翻到卡片背面还能看到具体做法，也支持添加自己的提示。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "灵感闪卡",
+        "音乐创作",
+        "随机组合"
+      ],
+      "author": "Tim Corin",
+      "product_url": "https://www.altroadstudio.com/apps/flipspark",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/flipspark-ahzv",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/flipspark-ahzv",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://altroadstudio.com/apps/flipspark",
+        "product_page_title": "Flipspark: Creative Prompt Cards for Music Producers — Altroad Studio",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 25,
+      "author_info": {
+        "public_name_or_handle": "Tim Corin",
+        "source_url": "https://builtbyvibe.dev/project/flipspark-ahzv",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_ea79f56cd02c",
+      "name": "Jynno",
+      "aliases": [],
+      "title_zh": "AI 图片与视频工作室",
+      "summary_zh": "在同一个工作室里生成和编辑图片、视频，制作产品画面、广告或故事素材。把常见的视觉创作任务集中起来，方便围绕一个主题继续制作。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "图像创作",
+        "视频创作",
+        "工作流"
+      ],
+      "author": "Allen Zhao",
+      "product_url": "https://jynno.com",
+      "repository_url": null,
+      "source_platform": "VibeCoding.is",
+      "source_url": "https://vibecoding.is/project/jynno/",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://vibecoding.is/project/jynno/",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_via_web_search",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://jynno.com",
+        "product_page_title": "AI Video Editor, Video & Image Studio | Jynno",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 26,
+      "author_info": {
+        "public_name_or_handle": "Allen Zhao",
+        "source_url": "https://vibecoding.is/project/jynno/",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_13aed6a99f3f",
+      "name": "Zoivu",
+      "aliases": [],
+      "title_zh": "原创角色设计工具",
+      "summary_zh": "从一个想法、一张允许使用的照片或随机提示开始，探索原创角色的外形。继续整理角色参考图，并制作漫画和贴纸等表达，让人物设定逐渐具体。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "原创角色",
+        "角色设计",
+        "贴纸"
+      ],
+      "author": "Liangqi Zhao",
+      "product_url": "https://zoivu.com",
+      "repository_url": null,
+      "source_platform": "VibeCoding.is",
+      "source_url": "https://vibecoding.is/project/zoivu/",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://vibecoding.is/project/zoivu/",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_via_web_search",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://zoivu.com",
+        "product_page_title": "OC Generator — Create Characters You Can Keep | Zoivu",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 27,
+      "author_info": {
+        "public_name_or_handle": "Liangqi Zhao",
+        "source_url": "https://vibecoding.is/project/zoivu/",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_8e64bd914c27",
+      "name": "MotifDeck",
+      "aliases": [],
+      "title_zh": "游戏角色动画制作工具",
+      "summary_zh": "上传角色图片，先生成动作视频，再提取和清理透明背景的画面帧。挑选需要的帧，调整顺序与时长，把静态角色整理成可用的动画素材。",
+      "category_id": "creative",
+      "category_zh": "设计创作",
+      "tags": [
+        "游戏美术",
+        "动作帧",
+        "角色动画"
+      ],
+      "author": "Liangqi Zhao",
+      "product_url": "https://motifdeck.com",
+      "repository_url": null,
+      "source_platform": "VibeCoding.is",
+      "source_url": "https://vibecoding.is/project/motifdeck/",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://vibecoding.is/project/motifdeck/",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_via_web_search",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://motifdeck.com",
+        "product_page_title": "AI Game Art Workspace for Characters & Motion | MotifDeck",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 28,
+      "author_info": {
+        "public_name_or_handle": "Liangqi Zhao",
+        "source_url": "https://vibecoding.is/project/motifdeck/",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_8c6df6ec1cc1",
+      "name": "Earth - The making of home",
+      "aliases": [],
+      "title_zh": "地球演变互动时间轴",
+      "summary_zh": "沿着时间轴探索地球怎样变化，观察大陆、海洋、冰层等在三维地球上的呈现。把漫长的地质历史和人类扩散过程变成可浏览的视觉内容。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "地球",
+        "时间轴",
+        "可视化学习"
+      ],
+      "author": "Ethan (@ethanplusai)",
+      "product_url": "https://earth.ethanplus.ai/",
+      "repository_url": "https://github.com/ethanplusai/earth-moon-solar",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/interactive-website-of-the-history-of-earth-and-human-civilization-8j4r",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Astra"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/interactive-website-of-the-history-of-earth-and-human-civilization-8j4r",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://earth.ethanplus.ai/",
+        "product_page_title": "EARTH — The making of home",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 29,
+      "author_info": {
+        "public_name_or_handle": "Ethan (@ethanplusai)",
+        "source_url": "https://builtbyvibe.dev/project/interactive-website-of-the-history-of-earth-and-human-civilization-8j4r",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_e8f60bbca102",
+      "name": "AniDex",
+      "aliases": [],
+      "title_zh": "真实动物互动图鉴",
+      "summary_zh": "像翻游戏里的生物图鉴一样认识真实动物。集中查看动物资料、体型和保护状态，用更直观的互动形式探索不同物种。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "动物图鉴",
+        "自然教育",
+        "数据展示"
+      ],
+      "author": "International_Sir943",
+      "product_url": "https://anidex.fyi/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/anidex-yqwz",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/anidex-yqwz",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://anidex.fyi/",
+        "product_page_title": "AniDex — A field guide to the animals we might lose",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 30,
+      "author_info": {
+        "public_name_or_handle": "International_Sir943",
+        "source_url": "https://builtbyvibe.dev/project/anidex-yqwz",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_7aa86eeac8e7",
+      "name": "Atrium",
+      "aliases": [],
+      "title_zh": "线上三维雕塑博物馆",
+      "summary_zh": "在网页里浏览来自不同文化和历史时期的雕塑，换角度观察作品。作者从展示一座雕塑开始，逐步扩展成一座可以探索的线上博物馆。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "虚拟博物馆",
+        "雕塑",
+        "文化探索"
+      ],
+      "author": "Michael Kushman",
+      "product_url": "https://atrium.earth",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/atrium-sp32",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "ChatGPT",
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/atrium-sp32",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "access_blocked_or_failed",
+        "product_http_status": 403,
+        "product_final_url": null,
+        "product_page_title": null,
+        "product_fetch_error": "HTTP Error 403: Forbidden",
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "needs_product_link_review",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [
+        "产品主页本次返回 HTTP 403；已读取目录详情，不能据此判定产品失效。发布体验入口前建议人工复核。"
+      ],
+      "display_index": 31,
+      "author_info": {
+        "public_name_or_handle": "Michael Kushman",
+        "source_url": "https://builtbyvibe.dev/project/atrium-sp32",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_c8ae86f27d5b",
+      "name": "Photoreal Solar System",
+      "aliases": [],
+      "title_zh": "三维太阳系探索",
+      "summary_zh": "在浏览器中探索行星、月球和太阳之间的位置与尺度关系。通过可操作的三维场景认识天体，让孩子提出的天文问题有一个直观的观察入口。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "天文",
+        "太阳系",
+        "三维学习"
+      ],
+      "author": "Danilo",
+      "product_url": "https://helian.systems",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/11-solar-system-in-the-browser-zstq",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Opus",
+        "Fable",
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/11-solar-system-in-the-browser-zstq",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://helian.systems",
+        "product_page_title": "Photoreal Solar System — every planet at true scale, true position",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 32,
+      "author_info": {
+        "public_name_or_handle": "Danilo",
+        "source_url": "https://builtbyvibe.dev/project/11-solar-system-in-the-browser-zstq",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_a24fb7e1fabf",
+      "name": "gcdatlas",
+      "aliases": [],
+      "title_zh": "字符画宇宙探索",
+      "summary_zh": "整个宇宙画面由文字字符组成。通过连续缩放，从近处天空探索到遥远天体，用特殊的视觉形式呈现行星、恒星和宇宙空间。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "字符宇宙",
+        "天文",
+        "尺度探索"
+      ],
+      "author": "eshin (github.com/eshin087)",
+      "product_url": "https://gcdatlas.com",
+      "repository_url": "https://github.com/eshin087/gcdatlas",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/gcdatlas-wsf3",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/gcdatlas-wsf3",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://gcdatlas.com",
+        "product_page_title": "gcdatlas · the real universe, drawn in ASCII",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 33,
+      "author_info": {
+        "public_name_or_handle": "eshin (github.com/eshin087)",
+        "source_url": "https://builtbyvibe.dev/project/gcdatlas-wsf3",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_9850ee1d78f8",
+      "name": "PC Anatomy",
+      "aliases": [],
+      "title_zh": "电脑硬件三维拆解",
+      "summary_zh": "在三维视图里探索一台电脑，点击不同部件了解它们的作用。把硬件知识放进可以观察和拆解的场景，帮助初学者理解机箱里面有什么。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "电脑硬件",
+        "三维拆解",
+        "交互学习"
+      ],
+      "author": "Yoseph (github.com/yoosseph)",
+      "product_url": "https://pc-anatomy.com/",
+      "repository_url": "https://github.com/Yoosseph/pc-anatomy",
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/pc-anatomy-aan7",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/pc-anatomy-aan7",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://pc-anatomy.com/",
+        "product_page_title": "PC Anatomy",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 34,
+      "author_info": {
+        "public_name_or_handle": "Yoseph (github.com/yoosseph)",
+        "source_url": "https://builtbyvibe.dev/project/pc-anatomy-aan7",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_1cd7caa814b0",
+      "name": "Pianalytic",
+      "aliases": [],
+      "title_zh": "钢琴练习可视化反馈",
+      "summary_zh": "用图表展示钢琴练习中的力度和时机差异，帮助练习者看清哪些地方需要调整。将演奏反馈变得可观察，让下一次练习更有针对性。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "钢琴",
+        "练习反馈",
+        "音乐学习"
+      ],
+      "author": "c0ntradicti0n",
+      "product_url": "https://pianalytic.art",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/pianalytic-7ky0",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "GitHub Copilot",
+        "ChatGPT",
+        "Google Gemini",
+        "Opus",
+        "Deepseek"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/pianalytic-7ky0",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://pianalytic.art",
+        "product_page_title": "Pianalytic — Interactive Piano Practice & Sight-Reading",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 35,
+      "author_info": {
+        "public_name_or_handle": "c0ntradicti0n",
+        "source_url": "https://builtbyvibe.dev/project/pianalytic-7ky0",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_610625e17b43",
+      "name": "ModuMath",
+      "aliases": [],
+      "title_zh": "数学题分步讲解与练习",
+      "summary_zh": "输入题目文字或照片，指出自己卡住的步骤，先理解为什么这样解，再做一道相关题检查是否学会。面向看得懂例题、换个数字就不会做的学生。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "数学",
+        "步骤解释",
+        "举一反三"
+      ],
+      "author": "ModuMath team",
+      "product_url": "https://math.hjinlabs.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/modumath-waw0",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/modumath-waw0",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://math.hjinlabs.com/",
+        "product_page_title": "모두의수학 — 틀려도 괜찮아, 다시 풀면 되니까!",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 36,
+      "author_info": {
+        "public_name_or_handle": "ModuMath team",
+        "source_url": "https://builtbyvibe.dev/project/modumath-waw0",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_5b0ec760c80a",
+      "name": "LyfSkills Kids Activity Planner",
+      "aliases": [],
+      "title_zh": "儿童课外活动推荐",
+      "summary_zh": "家长回答孩子年龄等几个问题，获得运动、音乐、舞蹈等课外活动方向。产品面向印度家庭，并提供当地课程的浏览入口，帮助从兴趣想法走向实际选择。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "儿童活动",
+        "家长工具",
+        "兴趣探索"
+      ],
+      "author": "Sumit Kapoor",
+      "product_url": "https://discover.lyfskills.com/kids-planner",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/lyfskills-kids-activity-planner-7s57",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/lyfskills-kids-activity-planner-7s57",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://discover.lyfskills.com/kids-planner",
+        "product_page_title": "Lyfskills Free Activity Planner for Kids",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 37,
+      "author_info": {
+        "public_name_or_handle": "Sumit Kapoor",
+        "source_url": "https://builtbyvibe.dev/project/lyfskills-kids-activity-planner-7s57",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_f7593e72b6c9",
+      "name": "Halfdans Quiz",
+      "aliases": [],
+      "title_zh": "课堂与聚会互动答题",
+      "summary_zh": "创建题目后，在共享屏幕上开启答题，参与者用手机输入房间码加入。每题限时作答、实时显示排名，适合课堂、朋友聚会或团队活动。",
+      "category_id": "learning",
+      "category_zh": "学习探索",
+      "tags": [
+        "互动答题",
+        "课堂",
+        "多人参与"
+      ],
+      "author": "Halfdan Timm (@halfdantimm)",
+      "product_url": "https://halfdansquiz.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/halfdans-quiz-8up3",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Lovable"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/halfdans-quiz-8up3",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://halfdansquiz.com/",
+        "product_page_title": "Halfdan’s Quiz - The always free Kahoot alternative",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 38,
+      "author_info": {
+        "public_name_or_handle": "Halfdan Timm (@halfdantimm)",
+        "source_url": "https://builtbyvibe.dev/project/halfdans-quiz-8up3",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_3bd4a4fa1503",
+      "name": "DisplayMath",
+      "aliases": [],
+      "title_zh": "电视尺寸与观看距离对比",
+      "summary_zh": "选好电视或显示器尺寸，再拖动观看距离，直观看它占据多大视野。帮助比较不同屏幕，避免只看英寸数字、不考虑实际摆放和观看位置。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "屏幕选购",
+        "可视化计算",
+        "空间"
+      ],
+      "author": "xcafebabe",
+      "product_url": "https://displaymath.com/?d=lg-g6-77_300cm,bfi-imax-row-f#canvas",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/displaymath-xrxb",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Codex"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/displaymath-xrxb",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://displaymath.com/?d=lg-g6-77_300cm,bfi-imax-row-f#canvas",
+        "product_page_title": "Screen Size Calculator: Compare TV & Monitor Sizes | DisplayMath",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 39,
+      "author_info": {
+        "public_name_or_handle": "xcafebabe",
+        "source_url": "https://builtbyvibe.dev/project/displaymath-xrxb",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_ce961e099808",
+      "name": "Time Pencil - Clock App",
+      "aliases": [],
+      "title_zh": "时钟式日程标记",
+      "summary_zh": "把一天的安排标在时钟上，抬眼就能看到时间和接下来的计划。作者将自己在纸上画时间安排的习惯做成应用，让日程像看钟一样直观。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "时间可视化",
+        "时钟",
+        "日程"
+      ],
+      "author": "vineetkl",
+      "product_url": "https://timepencil.app/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/a-paper-thing-i-drew-each-night-during-lockdown-turned-into-a-clock-app-l2zx",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Cursor"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/a-paper-thing-i-drew-each-night-during-lockdown-turned-into-a-clock-app-l2zx",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://timepencil.app/",
+        "product_page_title": "Time Pencil · A clock with some markers",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 40,
+      "author_info": {
+        "public_name_or_handle": "vineetkl",
+        "source_url": "https://builtbyvibe.dev/project/a-paper-thing-i-drew-each-night-during-lockdown-turned-into-a-clock-app-l2zx",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_441fdc0c3635",
+      "name": "LockFeed: Earn Screen Time",
+      "aliases": [],
+      "title_zh": "答题才能解锁手机应用",
+      "summary_zh": "选择想限制的应用，完成一小段学习挑战后才能获得使用时间。可以练词汇、认艺术作品或做其他题目，到时再次锁定，在刷手机之前加一个学习动作。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "屏幕时间",
+        "学习挑战",
+        "习惯"
+      ],
+      "author": "Joma",
+      "product_url": "https://apps.apple.com/us/app/lockfeed-earn-screen-time/id6819274567",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/lockfeed-earn-screen-time-cld5",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "ChatGPT",
+        "Astra"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/lockfeed-earn-screen-time-cld5",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://apps.apple.com/us/app/lockfeed-earn-screen-time/id6819274567",
+        "product_page_title": "‎LockFeed: Earn Screen Time App - App Store",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 41,
+      "author_info": {
+        "public_name_or_handle": "Joma",
+        "source_url": "https://builtbyvibe.dev/project/lockfeed-earn-screen-time-cld5",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_3c1e3d76c14f",
+      "name": "Tokochi - Companion that grows as you vibe code",
+      "aliases": [],
+      "title_zh": "随 AI 编程成长的虚拟宠物",
+      "summary_zh": "把提示、调试和 token 使用转成虚拟生物的成长表现。作者设想让不同的编程习惯影响宠物进化，用一个小搭子呈现自己的 AI 开发过程。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "虚拟搭子",
+        "编程",
+        "游戏化"
+      ],
+      "author": "IntelligentReview157",
+      "product_url": "https://tokochi.me/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/tokochi-companion-that-grows-as-you-vibe-code-idcy",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/tokochi-companion-that-grows-as-you-vibe-code-idcy",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://www.tokochi.me/",
+        "product_page_title": "Your Tokochi",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [
+        "成长机制依据作者公开介绍，未测试实际统计与进化行为。"
+      ],
+      "display_index": 42,
+      "author_info": {
+        "public_name_or_handle": "IntelligentReview157",
+        "source_url": "https://builtbyvibe.dev/project/tokochi-companion-that-grows-as-you-vibe-code-idcy",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_8c404836f881",
+      "name": "Shacam - Hand Gesture Webcam Canvas",
+      "aliases": [],
+      "title_zh": "手势控制的屏幕演示工具",
+      "summary_zh": "把图片、应用窗口或设备画面加入摄像头演示，再用手势与它们互动。可通过虚拟摄像头用于会议和录制，让讲解时的内容展示更灵活。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "手势交互",
+        "演示",
+        "虚拟摄像头"
+      ],
+      "author": "renatoworks",
+      "product_url": "https://shacam.com",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/shacam-hand-gesture-webcam-canvas",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude",
+        "Opus"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/shacam-hand-gesture-webcam-canvas",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://shacam.com",
+        "product_page_title": "Shacam for macOS • Screen sharing you can touch",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 43,
+      "author_info": {
+        "public_name_or_handle": "renatoworks",
+        "source_url": "https://builtbyvibe.dev/project/shacam-hand-gesture-webcam-canvas",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_fdb845afe922",
+      "name": "FocusPass: App Blocker",
+      "aliases": [],
+      "title_zh": "手机应用限时通行证",
+      "summary_zh": "先锁住容易让自己分心的应用，需要时再开启几分钟的临时通行。可以给这次使用写个理由，时间结束后自动锁回去，减少不知不觉一直刷的情况。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "专注",
+        "屏幕时间",
+        "自我管理"
+      ],
+      "author": "Honest Little Apps",
+      "product_url": "https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/focuspass-app-blocker-biei",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Rork"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/focuspass-app-blocker-biei",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://apps.apple.com/us/app/focuspass-app-blocker/id6795610975",
+        "product_page_title": "‎FocusPass: App Blocker App - App Store",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 44,
+      "author_info": {
+        "public_name_or_handle": "Honest Little Apps",
+        "source_url": "https://builtbyvibe.dev/project/focuspass-app-blocker-biei",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_993bff3a0ab2",
+      "name": "Now: ADHD Task Starter",
+      "aliases": [],
+      "title_zh": "帮你开始做事的待办工具",
+      "summary_zh": "屏幕上只放一个任务和一个具体的起步动作。任务太大、没精力或容易分心时，选择卡住的原因，再配合两分钟计时，从更小的一步开始。",
+      "category_id": "productivity",
+      "category_zh": "效率工具",
+      "tags": [
+        "任务启动",
+        "专注",
+        "小步行动"
+      ],
+      "author": "Honest Little Apps",
+      "product_url": "https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/now-adhd-task-starter-d7v0",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Rork"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/now-adhd-task-starter-d7v0",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://apps.apple.com/us/app/now-adhd-task-starter/id6794488304",
+        "product_page_title": "‎Now: ADHD Task Starter App - App Store",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 45,
+      "author_info": {
+        "public_name_or_handle": "Honest Little Apps",
+        "source_url": "https://builtbyvibe.dev/project/now-adhd-task-starter-d7v0",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_05272cb9767d",
+      "name": "stickyarchive",
+      "aliases": [],
+      "title_zh": "世界各地的公共便签墙",
+      "summary_zh": "写下一张便签，审核通过后加入公共墙面。可以按日期浏览不同人的记录，多语言便签也能查看英文翻译，让陌生人的小想法被更多人读到。",
+      "category_id": "life",
+      "category_zh": "生活与服务",
+      "tags": [
+        "公共便签",
+        "文字记录",
+        "社区"
+      ],
+      "author": "Alvin",
+      "product_url": "https://stickyarchive.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/permanent-archive-of-sticky-notes-651x",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Claude"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/permanent-archive-of-sticky-notes-651x",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://stickyarchive.com/",
+        "product_page_title": "StickyArchive — a public archive of sticky notes",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 46,
+      "author_info": {
+        "public_name_or_handle": "Alvin",
+        "source_url": "https://builtbyvibe.dev/project/permanent-archive-of-sticky-notes-651x",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_92ae63156490",
+      "name": "bittersweet",
+      "aliases": [],
+      "title_zh": "匿名写下没说出口的话",
+      "summary_zh": "把没有发出的消息、没说完的对话和遗憾的话匿名写下来。这个网站提供一个暂时安放这些文字的地方，让表达有出口，也不必真的发给对方。",
+      "category_id": "life",
+      "category_zh": "生活与服务",
+      "tags": [
+        "匿名表达",
+        "情绪记录",
+        "文字"
+      ],
+      "author": "Sampreeth Hegde (github.com/sampreethhegde)",
+      "product_url": "https://bittersweet.pythonanywhere.com/",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/bittersweet-qsk3",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "ChatGPT"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/bittersweet-qsk3",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://bittersweet.pythonanywhere.com/",
+        "product_page_title": "Bittersweet. — Things left unsaid",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 47,
+      "author_info": {
+        "public_name_or_handle": "Sampreeth Hegde (github.com/sampreethhegde)",
+        "source_url": "https://builtbyvibe.dev/project/bittersweet-qsk3",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_bfa26f0e3baf",
+      "name": "mygreen.world",
+      "aliases": [],
+      "title_zh": "植物识别与养护记录",
+      "summary_zh": "拍照识别家里的植物，保存到自己的数字花园。继续添加照片、养护笔记和浇水记录，并设置施肥、换盆等提醒，方便照顾不同植物。",
+      "category_id": "life",
+      "category_zh": "生活与服务",
+      "tags": [
+        "植物识别",
+        "数字花园",
+        "养护"
+      ],
+      "author": "Valter Plahuta (Eriva)",
+      "product_url": "https://mygreen.world",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/mygreenworld-6lpt",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex",
+        "Google Gemini"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/mygreenworld-6lpt",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://mygreen.world",
+        "product_page_title": "mygreen.world | AI aplikacija za prepoznavanje i njegu biljaka",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 48,
+      "author_info": {
+        "public_name_or_handle": "Valter Plahuta (Eriva)",
+        "source_url": "https://builtbyvibe.dev/project/mygreenworld-6lpt",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_b06868021ba4",
+      "name": "Spremly",
+      "aliases": [],
+      "title_zh": "家中物品收纳记录",
+      "summary_zh": "用照片或手动输入建立家庭物品清单，按房间和收纳位置分类。支持用二维码查找物品、与家人共享清单，也能记录食品到期时间并提醒使用。",
+      "category_id": "life",
+      "category_zh": "生活与服务",
+      "tags": [
+        "家庭收纳",
+        "物品清单",
+        "提醒"
+      ],
+      "author": "Valter Plahuta",
+      "product_url": "https://spremly.com",
+      "repository_url": null,
+      "source_platform": "BuiltByVibe",
+      "source_url": "https://builtbyvibe.dev/project/spremly-03gw",
+      "additional_source_urls": [],
+      "ai_tools_reported": [
+        "Codex",
+        "Google Gemini"
+      ],
+      "ai_development_evidence": {
+        "status": "directory_reported_tools",
+        "source_url": "https://builtbyvibe.dev/project/spremly-03gw",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_direct_html",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://spremly.com",
+        "product_page_title": "Spremly",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 49,
+      "author_info": {
+        "public_name_or_handle": "Valter Plahuta",
+        "source_url": "https://builtbyvibe.dev/project/spremly-03gw",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    },
+    {
+      "id": "vb_b17e75df9120",
+      "name": "CharityPoker",
+      "aliases": [],
+      "title_zh": "公益扑克活动报名管理",
+      "summary_zh": "为公益扑克活动管理报名、候补名单和座位安排。把组织者需要反复登记、更新的信息集中起来，减少现场协调时的混乱。",
+      "category_id": "life",
+      "category_zh": "生活与服务",
+      "tags": [
+        "活动组织",
+        "报名",
+        "座位管理"
+      ],
+      "author": "Jason Mcadams",
+      "product_url": "https://charitypoker.us/#demo",
+      "repository_url": null,
+      "source_platform": "VibeCoding.is",
+      "source_url": "https://vibecoding.is/project/charitypoker/",
+      "additional_source_urls": [],
+      "ai_tools_reported": [],
+      "ai_development_evidence": {
+        "status": "creator_statement_in_directory",
+        "source_url": "https://vibecoding.is/project/charitypoker/",
+        "independently_verified": false,
+        "note": "工具名称按目录/作者展示记录；未审核源码、开发日志或 AI 代码占比。"
+      },
+      "verification": {
+        "checked_date": "2026-11-30",
+        "source_page_status": "read_via_web_search",
+        "product_page_status": "http_accessible",
+        "product_http_status": 200,
+        "product_final_url": "https://charitypoker.us/#demo",
+        "product_page_title": "CharityPoker.us | Poker room management",
+        "product_fetch_error": null,
+        "functionally_tested": false,
+        "note": "链接检查只确认网页响应和标题，不代表功能、上线成熟度、用户量或商业收入已验证。"
+      },
+      "review_status": "source_reviewed_not_functionally_tested",
+      "image_url": null,
+      "image_rights_status": "not_collected",
+      "revenue": null,
+      "editorial_notes": [],
+      "display_index": 50,
+      "author_info": {
+        "public_name_or_handle": "Jason Mcadams",
+        "source_url": "https://vibecoding.is/project/charitypoker/",
+        "note": "来源页公开署名；可能为昵称、团队名或项目名，未核验真实身份。"
+      }
+    }
+  ],
+  "editorial_version": "2.0",
+  "editorial_updated_date": "2026-11-30",
+  "editorial_guidelines": [
+    "标题直接描述用途、玩法或视觉效果，不强求统一句式。",
+    "简介说明具体操作和能得到的结果，不添加未经来源支持的功能。",
+    "中文标题为编辑命名，原项目名称保留在name。",
+    "作者保留公开署名，不推测真实姓名、职业或经历。"
+  ]
+}
