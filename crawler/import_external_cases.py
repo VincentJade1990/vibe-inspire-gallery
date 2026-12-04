@@ -47,6 +47,7 @@ CATEGORY_MAP = {
 PLATFORM_MAP = {
     "BuiltByVibe": "builtbyvibe",
     "VibeCoding.is": "vibecoding",
+    "Made with Lovable": "lovable",
 }
 
 
