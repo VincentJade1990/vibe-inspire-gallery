@@ -12,22 +12,33 @@
       --file crawler/data/vibebubble_cases_50.json --apply
 """
 import argparse
+import io
 import json
 import os
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import requests
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 ENV_LOCAL = ROOT / "client" / ".env.local"
 PREVIEW_FILE = ROOT / "crawler" / "data" / "external_cases_preview.json"
+BUCKET = "inspiration-images"
+FOLDER = "imported"
+UA = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+)
 
 CATEGORY_MAP = {
     "games": "小游戏",
     "visual": "创意设计",
     "creative": "内容创作",
+    "developer": "效率工具",
+    "business": "效率工具",
     "learning": "其他",
     "productivity": "效率工具",
     "life": "生活助手",
@@ -113,8 +124,77 @@ def map_item(item, status):
         "status": status,
         "is_featured": False,
         "allow_random": False,
-        "product_url": item.get("product_url") or None,
+        "product_url": item.get("product_url") or item.get("repository_url") or None,
     }
+
+
+def sanitize_svg(data):
+    """去掉 SVG 里的脚本和事件处理器，避免存储层出现可执行内容。"""
+    text = data.decode("utf-8", "ignore")
+    text = re.sub(r"<script[\s\S]*?</script>", "", text, flags=re.I)
+    text = re.sub(r"\son\w+\s*=\s*(['\"]).*?\1", "", text, flags=re.I)
+    text = re.sub(r"javascript:", "", text, flags=re.I)
+    return text.encode("utf-8")
+
+
+def upload_cover(image_url, referer, item_id, sb_url, sb_key):
+    """下载封面并转存到 Supabase Storage。返回 (public_url, error)。"""
+    if not image_url:
+        return None, "没有图片地址"
+    candidates = [referer, "https://builtbyvibe.dev/", None]
+    response = None
+    for ref in candidates:
+        headers = {"User-Agent": UA, "Accept": "image/*,*/*;q=0.8"}
+        if ref:
+            headers["Referer"] = ref
+        try:
+            current = requests.get(image_url, headers=headers, timeout=25)
+            if current.ok and current.headers.get("content-type", "").lower().startswith("image/"):
+                response = current
+                break
+        except Exception:
+            continue
+    if response is None:
+        return None, "图片下载失败"
+
+    content_type = response.headers.get("content-type", "").split(";")[0].lower()
+    safe_id = re.sub(r"[^a-zA-Z0-9_-]+", "-", item_id or "case")
+    try:
+        if "svg" in content_type or image_url.lower().split("?")[0].endswith(".svg"):
+            body = sanitize_svg(response.content)
+            filename = f"vb200_{safe_id}.svg"
+            upload_type = "image/svg+xml"
+        else:
+            image = Image.open(io.BytesIO(response.content))
+            image.load()
+            if image.mode in ("RGBA", "LA") or (image.mode == "P" and "transparency" in image.info):
+                rgba = image.convert("RGBA")
+                background = Image.new("RGB", rgba.size, (10, 12, 24))
+                background.paste(rgba, mask=rgba.split()[-1])
+                image = background
+            else:
+                image = image.convert("RGB")
+            image.thumbnail((1200, 1200), Image.LANCZOS)
+            buffer = io.BytesIO()
+            image.save(buffer, "WEBP", quality=82, method=6)
+            body = buffer.getvalue()
+            filename = f"vb200_{safe_id}.webp"
+            upload_type = "image/webp"
+        upload = requests.post(
+            f"{sb_url}/storage/v1/object/{BUCKET}/{FOLDER}/{filename}",
+            headers={
+                "apikey": sb_key,
+                "Authorization": f"Bearer {sb_key}",
+                "Content-Type": upload_type,
+                "x-upsert": "true",
+            },
+            data=body,
+            timeout=30,
+        )
+        upload.raise_for_status()
+        return f"{sb_url}/storage/v1/object/public/{BUCKET}/{FOLDER}/{filename}", None
+    except Exception as exc:
+        return None, str(exc)[:160]
 
 
 def fetch_existing(url, key):
@@ -135,6 +215,7 @@ def main():
     parser.add_argument("--apply", action="store_true", help="真正写入 Supabase")
     parser.add_argument("--status", default="draft", choices=["draft", "published"])
     parser.add_argument("--limit", type=int, default=0, help="只处理前 N 条，便于试跑")
+    parser.add_argument("--images", action="store_true", help="下载并转存封面到 Supabase Storage")
     args = parser.parse_args()
 
     source_path = Path(args.file)
@@ -162,6 +243,7 @@ def main():
     existing_urls.discard("")
 
     mapped, skipped = [], []
+    image_sources = {}
     seen_urls, seen_titles = set(), set()
     for raw in items[: args.limit or None]:
         name = (raw.get("name") or "").strip()
@@ -181,7 +263,13 @@ def main():
 
         seen_urls.update(keys)
         seen_titles.add(title_key)
-        mapped.append(map_item(raw, args.status))
+        payload = map_item(raw, args.status)
+        mapped.append(payload)
+        image_sources[payload["slug"]] = (
+            raw.get("image_final_url") or raw.get("image_url"),
+            raw.get("image_source_url") or raw.get("source_url"),
+            raw.get("id") or payload["slug"],
+        )
 
     preview = {
         "source_file": str(source_path),
@@ -189,6 +277,7 @@ def main():
         "mapped": len(mapped),
         "skipped": len(skipped),
         "status": args.status,
+        "image_available": sum(1 for value in image_sources.values() if value[0]),
         "skipped_items": skipped,
         "items": mapped,
     }
@@ -196,6 +285,8 @@ def main():
     PREVIEW_FILE.write_text(json.dumps(preview, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"数据集: {len(items)} 条，可导入: {len(mapped)} 条，跳过: {len(skipped)} 条")
+    if args.images:
+        print(f"带图片地址: {sum(1 for value in image_sources.values() if value[0])} 条")
     if skipped:
         for name, reason in skipped[:10]:
             print(f"  跳过 {name}: {reason}")
@@ -214,6 +305,33 @@ def main():
         "Content-Type": "application/json",
         "Prefer": "return=representation",
     }
+    covers = {}
+    if args.images:
+        targets = [(slug, value) for slug, value in image_sources.items() if value[0]]
+        print(f"开始处理封面: {len(targets)} 张...")
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            futures = {
+                pool.submit(upload_cover, value[0], value[1], value[2], url, service_key): slug
+                for slug, value in targets
+            }
+            done = 0
+            for future in as_completed(futures):
+                slug = futures[future]
+                cover_url, error = future.result()
+                if cover_url:
+                    covers[slug] = cover_url
+                else:
+                    print(f"  [封面跳过] {slug}: {error}")
+                done += 1
+                if done % 20 == 0:
+                    print(f"  封面进度 {done}/{len(targets)}")
+        for payload in mapped:
+            cover_url = covers.get(payload["slug"])
+            if cover_url:
+                payload["cover_image_url"] = cover_url
+                payload["gallery_images"] = [cover_url]
+        print(f"封面完成: {len(covers)}/{len(targets)}")
+
     inserted, failed = 0, []
     for index, payload in enumerate(mapped, 1):
         response = requests.post(
